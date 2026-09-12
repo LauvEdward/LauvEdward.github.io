@@ -137,6 +137,14 @@
             align-items: center;
             justify-content: center;
             flex-shrink: 0;
+            overflow: hidden;
+        }
+
+        .app-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
         }
 
         .app-info h3 {
@@ -180,6 +188,26 @@
 
         .btn-link:hover {
             opacity: 0.9;
+        }
+
+        .app-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .btn-soon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            background: #F1F5F9;
+            color: var(--text-muted);
+            padding: 10px 18px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            border: 1px dashed var(--border);
         }
 
         /* Support & Contact Card */
@@ -260,35 +288,110 @@
         <section>
             <h2 class="section-title">📱 Our Applications</h2>
             <div class="apps-grid">
-                
-                <!-- App 1: Donut Shuffle -->
+
+                <!-- App: Taste SG (Ăn Vặt SG) -->
                 <div class="app-card">
                     <div>
                         <div class="app-header">
-                            <div class="app-icon">🍩</div>
+                            <div class="app-icon"><img src="assets/icons/taste-sg.png" alt="Taste SG icon"></div>
+                            <div class="app-info">
+                                <h3>Taste SG</h3>
+                                <span class="tag">Travel & Food</span>
+                            </div>
+                        </div>
+                        <p class="app-desc">Discover Saigon's best street food and local eateries — from hidden sidewalk stalls to local favorites. Check in with GPS, build your food passport, and get suggestions on what to eat next.</p>
+                    </div>
+                    <div class="app-buttons">
+                        <a href="https://play.google.com/store/apps/details?id=edwardlauv.travel_check" target="_blank" class="btn-link">Google Play ↗</a>
+                        <span class="btn-soon">App Store — Coming soon</span>
+                    </div>
+                </div>
+
+                <!-- App: Kế Hoạch Cưới (Wedding Planner) -->
+                <div class="app-card">
+                    <div>
+                        <div class="app-header">
+                            <div class="app-icon"><img src="assets/icons/ke-hoach-cuoi.png" alt="Kế Hoạch Cưới icon"></div>
+                            <div class="app-info">
+                                <h3>Kế Hoạch Cưới</h3>
+                                <span class="tag">Lifestyle</span>
+                            </div>
+                        </div>
+                        <p class="app-desc">An all-in-one wedding planning companion for couples: to-do checklist with 50+ suggested tasks, budget tracker, guest list, vendor tracker, wedding-day timeline and seating chart. Free, works offline, and pairs with your partner via QR code to share one plan.</p>
+                    </div>
+                    <div class="app-buttons">
+                        <a href="https://play.google.com/store/apps/details?id=edwardlauv.planwedding" target="_blank" class="btn-link">Google Play ↗</a>
+                        <a href="https://apps.apple.com/app/id6764102557" target="_blank" class="btn-link">App Store ↗</a>
+                    </div>
+                </div>
+
+                <!-- App: Money Ma -->
+                <div class="app-card">
+                    <div>
+                        <div class="app-header">
+                            <div class="app-icon"><img src="assets/icons/money-ma.png" alt="Money Ma icon"></div>
+                            <div class="app-info">
+                                <h3>Money Ma</h3>
+                                <span class="tag">Finance</span>
+                            </div>
+                        </div>
+                        <p class="app-desc">A fast, minimalist expense tracker: log spending in seconds, track budgets and savings goals, see a category donut chart and weekly insights, set up recurring transactions, and build a daily logging streak. Private by design — your data stays on your device.</p>
+                    </div>
+                    <div class="app-buttons">
+                        <a href="https://play.google.com/store/apps/details?id=edwardlauv.money_ma" target="_blank" class="btn-link">Google Play ↗</a>
+                        <a href="https://apps.apple.com/app/id6764090934" target="_blank" class="btn-link">App Store ↗</a>
+                    </div>
+                </div>
+
+                <!-- App: ShadowGrid -->
+                <div class="app-card">
+                    <div>
+                        <div class="app-header">
+                            <div class="app-icon"><img src="assets/icons/shadowgrid.png" alt="ShadowGrid icon"></div>
+                            <div class="app-info">
+                                <h3>ShadowGrid</h3>
+                                <span class="tag">Puzzle Game</span>
+                            </div>
+                        </div>
+                        <p class="app-desc">A calm 3D puzzle: stack and rotate blocks until the shadows they cast on two walls match the target silhouette. 200 handcrafted levels plus a tougher 100-level Pro pack, five visual skins, and a global leaderboard.</p>
+                    </div>
+                    <div class="app-buttons">
+                        <a href="https://apps.apple.com/app/id6802219878" target="_blank" class="btn-link">App Store ↗</a>
+                    </div>
+                </div>
+
+                <!-- App: Rabbit Record -->
+                <div class="app-card">
+                    <div>
+                        <div class="app-header">
+                            <div class="app-icon"><img src="assets/icons/rabbit-record.png" alt="Rabbit Record icon"></div>
+                            <div class="app-info">
+                                <h3>Rabbit Record</h3>
+                                <span class="tag">Photo & Video</span>
+                            </div>
+                        </div>
+                        <p class="app-desc">A fast, minimal camera built for privacy: tap once to record (up to 4K/60fps, free, no watermark), with a Black Screen Mode for discreet recording. Keep sensitive clips in a Face ID/PIN-protected Secret Album, with optional decoy vaults and encrypted iCloud backup.</p>
+                    </div>
+                    <div class="app-buttons">
+                        <a href="https://apps.apple.com/app/id6800654107" target="_blank" class="btn-link">App Store ↗</a>
+                    </div>
+                </div>
+
+                <!-- App: Donut Shuffle -->
+                <div class="app-card">
+                    <div>
+                        <div class="app-header">
+                            <div class="app-icon"><img src="assets/icons/donut-shuffle.png" alt="Donut Shuffle icon"></div>
                             <div class="app-info">
                                 <h3>Donut Shuffle</h3>
                                 <span class="tag">Puzzle Game</span>
                             </div>
                         </div>
-                        <p class="app-desc">A fun and addictive donut delivery sorting puzzle game. Deliver colorful donut orders to waiting customers!</p>
+                        <p class="app-desc">A cozy donut-sorting puzzle: tap to pick up and stack donuts by flavor, fulfill every order, and deliver sweetness across five neighborhoods. Hundreds of levels with hidden flavors, locked pegs and timed orders to keep things interesting.</p>
                     </div>
-                    <a href="https://apps.apple.com" target="_blank" class="btn-link">View on App Store ↗</a>
-                </div>
-
-                <!-- App 2: Nutrition Calculation / Other app -->
-                <div class="app-card">
-                    <div>
-                        <div class="app-header">
-                            <div class="app-icon">🥗</div>
-                            <div class="app-info">
-                                <h3>Nutrition Calculation</h3>
-                                <span class="tag">Health & Fitness</span>
-                            </div>
-                        </div>
-                        <p class="app-desc">Track and calculate daily nutritional values, calories, and macros easily to maintain a healthy lifestyle.</p>
+                    <div class="app-buttons">
+                        <a href="https://apps.apple.com/app/id6805096628" target="_blank" class="btn-link">App Store ↗</a>
                     </div>
-                    <a href="https://apps.apple.com" target="_blank" class="btn-link">View on App Store ↗</a>
                 </div>
 
             </div>
